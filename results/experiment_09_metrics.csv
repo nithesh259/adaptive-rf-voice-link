@@ -1,0 +1,2 @@
+sample_rate_hz,duration_seconds,carrier_frequency_hz,modulation_index,target_snr_db,actual_snr_db,correlation,rmse
+16000,10.6666875,50000,0.7,10,10.002401338104569,0.8903554527783345,0.08091263909989412
