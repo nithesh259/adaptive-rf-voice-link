@@ -3,3 +3,6 @@ __pycache__/
 *.py[cod]
 .vscode/
 .idea/
+
+# Generated audio outputs
+results/**/*.wav
