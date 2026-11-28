@@ -1,0 +1,12 @@
+EXPERIMENT 22: RANDOM SNR VARIATION
+
+Global actual SNR: 5.7358 dB
+Global estimated SNR: 5.7358 dB
+Global selected cutoff: 1500 Hz
+
+Segment selection matches: 6/12
+
+fixed: Correlation=0.391728, RMSE=0.170912
+global_adaptive: Correlation=0.391728, RMSE=0.170912
+segment_adaptive: Correlation=0.487682, RMSE=0.199340
+segment_oracle: Correlation=0.475593, RMSE=0.201490
